@@ -58,3 +58,4 @@ Veri Akışı   → RTSP / video dosyası
 - Hız ihlali tespiti ve otomatik loglama
 - GPU hızlandırmalı çıkarım
 - Konfigürasyon dosyaları ile ölçüm hattı ayarlanabilirliği
+

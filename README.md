@@ -59,3 +59,4 @@ Veri Akışı   → RTSP / video dosyası
 - GPU hızlandırmalı çıkarım
 - Konfigürasyon dosyaları ile ölçüm hattı ayarlanabilirliği
 
+
